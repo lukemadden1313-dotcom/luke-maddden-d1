@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ralle Movements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="nav__logo" data-page="home">
+        <img src="assets/images/ralle-logo-white.png" alt="Ralle" class="nav__logo-img">
+      </a>
+      <div class="nav__links">
+        <a href="#" class="nav__link" data-dropdown="events">
+          <span class="nav__dot"></span> EVENTS
+        </a>
+        <span class="nav__divider">+</span>
+        <a href="#" class="nav__link" data-dropdown="shop">
+          <span class="nav__dot"></span> SHOP
+        </a>
+        <span class="nav__divider">+</span>
+        <a href="#" class="nav__link" data-dropdown="connect">
+          <span class="nav__dot"></span> CONNECT
+        </a>
+        <span class="nav__divider">+</span>
+        <a href="#" class="nav__link" data-dropdown="about">
+          <span class="nav__dot"></span> ABOUT
+        </a>
+        <span class="nav__divider">|</span>
+        <a href="#" class="nav__link" data-dropdown="partners">
+          <span class="nav__dot"></span> PARTNERS
+        </a>
+      </div>
+      <div class="nav__actions">
+        <a href="#" class="nav__action-btn">LOG IN</a>
+        <a href="#" class="nav__action-btn nav__action-btn--cart">CART (0)</a>
+      </div>
+      <button class="nav__mobile-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mega Dropdown: Events -->
+    <div class="mega-dropdown" id="dropdown-events">
+      <div class="mega-dropdown__inner">
+        <div class="mega-dropdown__categories">
+          <a href="#" class="mega-cat" data-page="events">Full Calendar <sup>[24]</sup></a>
+          <a href="#" class="mega-cat">New York City <sup>[08]</sup></a>
+          <a href="#" class="mega-cat">Minneapolis <sup>[06]</sup></a>
+          <a href="#" class="mega-cat">Run Clubs <sup>[12]</sup></a>
+          <a href="#" class="mega-cat">Calisthenics <sup>[05]</sup></a>
+          <a href="#" class="mega-cat">Workshops <sup>[04]</sup></a>
+          <a href="#" class="mega-cat">Free <sup>[10]</sup></a>
+        </div>
+        <div class="mega-dropdown__featured">
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/run-waterfront.jpg')"></div>
+            <div class="mega-featured-card__meta">
+              <span class="mega-featured-card__tag">FEATURED</span>
+              <span>03/15</span>
+              <span>WATERFRONT RUN CLUB</span>
+            </div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/bar-hang.jpg')"></div>
+            <div class="mega-featured-card__meta">
+              <span class="mega-featured-card__tag">FEATURED</span>
+              <span>03/22</span>
+              <span>OUTDOOR CALISTHENICS JAM</span>
+            </div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/yoga-tree.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: Shop -->
+    <div class="mega-dropdown" id="dropdown-shop">
+      <div class="mega-dropdown__inner">
+        <div class="mega-dropdown__categories">
+          <a href="#" class="mega-cat" data-page="shop">Shop All <sup>[21]</sup></a>
+          <a href="#" class="mega-cat">Tees <sup>[08]</sup></a>
+          <a href="#" class="mega-cat">Hoodies <sup>[04]</sup></a>
+          <a href="#" class="mega-cat">Shorts <sup>[03]</sup></a>
+          <a href="#" class="mega-cat">Hats <sup>[03]</sup></a>
+          <a href="#" class="mega-cat">Accessories <sup>[03]</sup></a>
+        </div>
+        <div class="mega-dropdown__featured">
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/hero-ralle-hat.jpg')"></div>
+            <div class="mega-featured-card__meta">
+              <span class="mega-featured-card__tag">FEATURED</span>
+              <span>RALLE RUNNING HAT</span>
+            </div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/shoe-detail.jpg')"></div>
+            <div class="mega-featured-card__meta">
+              <span class="mega-featured-card__tag">FEATURED</span>
+              <span>RALLE SOCKS</span>
+            </div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/shoe-stretch.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: Connect -->
+    <div class="mega-dropdown" id="dropdown-connect">
+      <div class="mega-dropdown__inner">
+        <div class="mega-dropdown__categories">
+          <a href="#" class="mega-cat" data-page="connect">Community</a>
+          <a href="#" class="mega-cat">Press</a>
+          <a href="#" class="mega-cat">Contact</a>
+          <a href="#" class="mega-cat">FAQ</a>
+        </div>
+        <div class="mega-dropdown__featured">
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/run-club-group.jpg')"></div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/winter-crew.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: About -->
+    <div class="mega-dropdown" id="dropdown-about">
+      <div class="mega-dropdown__inner">
+        <div class="mega-dropdown__categories">
+          <a href="#" class="mega-cat" data-page="about">Our Story</a>
+          <a href="#" class="mega-cat">Movement Pillars</a>
+          <a href="#" class="mega-cat">Vision & Mission</a>
+          <a href="#" class="mega-cat">Brand Values</a>
+        </div>
+        <div class="mega-dropdown__featured">
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/rooftop-group.jpg')"></div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/street-hug.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: Partners -->
+    <div class="mega-dropdown" id="dropdown-partners">
+      <div class="mega-dropdown__inner">
+        <div class="mega-dropdown__categories">
+          <a href="#" class="mega-cat" data-page="partners">All Partners <sup>[06]</sup></a>
+          <a href="#" class="mega-cat">Brand Activations</a>
+          <a href="#" class="mega-cat">Collaborations</a>
+          <a href="#" class="mega-cat">Sponsorships</a>
+        </div>
+        <div class="mega-dropdown__featured">
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/fishing-group.jpg')"></div>
+          </div>
+          <div class="mega-featured-card">
+            <div class="mega-featured-card__img" style="background-image: url('assets/photos/hangout-drinks.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="#" class="mobile-menu__link" data-page="events">EVENTS</a>
+      <a href="#" class="mobile-menu__link" data-page="shop">SHOP</a>
+      <a href="#" class="mobile-menu__link" data-page="connect">CONNECT</a>
+      <a href="#" class="mobile-menu__link" data-page="about">ABOUT</a>
+      <a href="#" class="mobile-menu__link" data-page="partners">PARTNERS</a>
+      <div class="mobile-menu__actions">
+        <a href="#" class="nav__action-btn">LOG IN</a>
+        <a href="#" class="nav__action-btn">CART (0)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- PAGE: Home -->
+    <section class="page page--home active" id="page-home">
+      <div class="hero">
+        <video class="hero__video" autoplay muted loop playsinline poster="assets/photos/run-waterfront.jpg">
+          <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <p class="hero__tagline">PART MOVEMENT. PART SOCIAL. ALWAYS BOTH.</p>
+        </div>
+        <div class="hero__bottom-left">
+          <span class="hero__time" id="heroTime"></span>
+          <span class="hero__status">COMMUNITY FIRST</span>
+          <span class="hero__status">NYC &mdash; MINNEAPOLIS</span>
+          <span class="hero__copy">&copy;2026 RALLE MOVEMENTS</span>
+        </div>
+        <button class="hero__pause-btn" id="heroPause">&#9646;&#9646; PAUSE</button>
+      </div>
+    </section>
+
+    <!-- PAGE: Events -->
+    <section class="page page--events" id="page-events">
+      <div class="page__header page__header--dark page__header--video">
+        <video class="page__header-video" autoplay muted loop playsinline>
+          <source src="assets/videos/events-accent.mp4" type="video/mp4">
+        </video>
+        <div class="page__header-overlay"></div>
+        <h1 class="page__title">EVENTS</h1>
+      </div>
+      <div class="events-layout">
+        <div class="events-layout__list">
+          <div class="events-filters">
+            <button class="events-filters__toggle"><span>&#9776;</span> SHOW FILTERS <span>+</span></button>
+          </div>
+          <div class="events-filters__panel" id="eventsFilterPanel">
+            <div class="events-filters__group">
+              <h4>AVAILABILITY</h4>
+              <a href="#">Open [19]</a>
+              <a href="#">Sold Out [02]</a>
+            </div>
+            <div class="events-filters__group">
+              <h4>EVENT TYPE</h4>
+              <a href="#">Run Club [12]</a>
+              <a href="#">Calisthenics [05]</a>
+              <a href="#">Workshop [04]</a>
+              <a href="#">Social [03]</a>
+            </div>
+            <div class="events-filters__group">
+              <h4>LOCATION</h4>
+              <a href="#" class="active">New York City [08]</a>
+              <a href="#">Minneapolis [06]</a>
+            </div>
+          </div>
+          <div class="events-list">
+            <div class="event-row">
+              <span class="event-row__date">03/12</span>
+              <span class="event-row__title">WEDNESDAY NIGHT RUN CLUB &mdash; CENTRAL PARK</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/13</span>
+              <span class="event-row__title">CALISTHENICS IN THE PARK &mdash; MINNEHAHA FALLS</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> MINNEAPOLIS</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/14</span>
+              <span class="event-row__title">BREATHWORK & STRETCHING WORKSHOP</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/15</span>
+              <span class="event-row__title">SATURDAY MORNING 5K &mdash; PROSPECT PARK</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/16</span>
+              <span class="event-row__title">COMMUNITY POTLUCK & MOVEMENT JAM</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> MINNEAPOLIS</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/18</span>
+              <span class="event-row__title">BRIDGE RUN &mdash; BROOKLYN BRIDGE</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/19</span>
+              <span class="event-row__title">WEDNESDAY NIGHT RUN CLUB &mdash; CENTRAL PARK</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/20</span>
+              <span class="event-row__title">OUTDOOR PULL-UP CHALLENGE</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> MINNEAPOLIS</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/22</span>
+              <span class="event-row__title">RALLE X HOKA TRAIL RUN</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/25</span>
+              <span class="event-row__title">YOGA & CONVERSATION CIRCLE</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> MINNEAPOLIS</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/26</span>
+              <span class="event-row__title">WEDNESDAY NIGHT RUN CLUB &mdash; CENTRAL PARK</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/28</span>
+              <span class="event-row__title">BODYWEIGHT BOOTCAMP &mdash; GOLD MEDAL PARK</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> MINNEAPOLIS</span>
+            </div>
+            <div class="event-row">
+              <span class="event-row__date">03/29</span>
+              <span class="event-row__title">SUNRISE LONG RUN &mdash; EAST RIVER TRAIL</span>
+              <span class="event-row__location"><span class="event-row__dot"></span> NEW YORK</span>
+            </div>
+          </div>
+        </div>
+        <div class="events-layout__images">
+          <div class="events-img-card">
+            <div class="events-img-card__img" style="background-image: url('assets/photos/street-run.jpg')"></div>
+            <div class="events-img-card__meta">
+              <span>03/15</span>
+              <span>SATURDAY MORNING 5K...</span>
+            </div>
+            <span class="events-img-card__dot"></span>
+          </div>
+          <div class="events-img-card">
+            <div class="events-img-card__img" style="background-image: url('assets/photos/hero-trail-run.jpg')"></div>
+            <div class="events-img-card__meta">
+              <span>03/22</span>
+              <span>RALLE X HOKA TRAIL...</span>
+            </div>
+            <span class="events-img-card__dot"></span>
+          </div>
+          <div class="events-img-card">
+            <div class="events-img-card__img" style="background-image: url('assets/photos/yoga-warrior.jpg')"></div>
+            <div class="events-img-card__meta">
+              <span>03/25</span>
+              <span>YOGA & CONVERSATION...</span>
+            </div>
+            <span class="events-img-card__dot"></span>
+          </div>
+          <div class="events-img-card events-img-card--video">
+            <video class="events-img-card__video" autoplay muted loop playsinline>
+              <source src="assets/videos/events-featured.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: Shop -->
+    <section class="page page--shop" id="page-shop">
+      <div class="page__header page__header--light page__header--video">
+        <video class="page__header-video" autoplay muted loop playsinline>
+          <source src="assets/videos/shop-accent.mp4" type="video/mp4">
+        </video>
+        <div class="page__header-overlay page__header-overlay--light"></div>
+        <h1 class="page__title page__title--dark">SHOP</h1>
+      </div>
+      <div class="shop-layout">
+        <div class="shop-filters">
+          <button class="shop-filters__btn active">ALL ITEMS</button>
+          <button class="shop-filters__btn">TEES</button>
+          <button class="shop-filters__btn">HOODIES</button>
+          <button class="shop-filters__btn">SHORTS</button>
+          <button class="shop-filters__btn">HATS</button>
+          <button class="shop-filters__btn">ACCESSORIES</button>
+        </div>
+        <div class="shop-grid">
+          <div class="product-card">
+            <div class="product-card__img" style="background-image: url('assets/photos/hero-ralle-hat.jpg')"></div>
+            <div class="product-card__info">
+              <span class="product-card__name">RALLE RUN HAT &mdash; BLACK</span>
+              <span class="product-card__price">$35</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img" style="background-image: url('assets/photos/shoe-detail.jpg')"></div>
+            <div class="product-card__info">
+              <span class="product-card__name">RALLE CREW SOCKS</span>
+              <span class="product-card__price">$18</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img" style="background-image: url('assets/photos/shoe-stretch.jpg')"></div>
+            <div class="product-card__info">
+              <span class="product-card__name">RALLE ON RUNNING COLLAB</span>
+              <span class="product-card__price">$160</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img" style="background-image: url('assets/photos/lacing-up.jpg')"></div>
+            <div class="product-card__info">
+              <span class="product-card__name">RALLE TRAINING SHORTS</span>
+              <span class="product-card__price">$55</span>
+            </div>
+          </div>
+        </div>
+        <div class="shop-coming-soon">
+          <p>More items dropping soon. Stay connected.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: Connect -->
+    <section class="page page--connect" id="page-connect">
+      <div class="page__header page__header--blue">
+        <h1 class="page__title">CONNECT</h1>
+      </div>
+      <div class="connect-layout">
+        <!-- Community Section -->
+        <div class="connect-section">
+          <div class="connect-section__text">
+            <p class="connect-section__lead">Join a Community That Moves Together.</p>
+            <p>Whether it's a run club through city streets, calisthenics in the park, or a post-workout coffee conversation &mdash; Ralle is about showing up, moving together, and building real connections. No prerequisites. No ego. Just people who believe movement is better shared.</p>
+            <a href="#" class="connect-cta">JOIN THE COMMUNITY &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Video Banner -->
+        <div class="connect-video-banner">
+          <video class="connect-video-banner__video" autoplay muted loop playsinline>
+            <source src="assets/videos/connect-accent.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="connect-photos">
+          <div class="connect-photo" style="background-image: url('assets/photos/run-club-group.jpg')"></div>
+          <div class="connect-photo" style="background-image: url('assets/photos/yoga-park.jpg')"></div>
+          <div class="connect-photo" style="background-image: url('assets/photos/community-park.jpg')"></div>
+          <div class="connect-photo" style="background-image: url('assets/photos/street-hug.jpg')"></div>
+        </div>
+
+        <!-- Press Section -->
+        <div class="connect-section connect-section--press">
+          <h2 class="connect-section__heading">Press</h2>
+          <div class="connect-press-grid">
+            <a href="#" class="press-card">
+              <div class="press-card__img" style="background-image: url('assets/photos/rooftop-group.jpg')"></div>
+              <p class="press-card__title">"How Ralle is Redefining Fitness Culture"</p>
+              <span class="press-card__source">Well+Good</span>
+            </a>
+            <a href="#" class="press-card">
+              <div class="press-card__img" style="background-image: url('assets/photos/run-track.jpg')"></div>
+              <p class="press-card__title">"The Run Club That Feels Like Family"</p>
+              <span class="press-card__source">Runner's World</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="connect-section connect-section--contact">
+          <h2 class="connect-section__heading">Contact</h2>
+          <form class="connect-form">
+            <div class="connect-form__row">
+              <input type="text" placeholder="Name" class="connect-form__input">
+              <input type="email" placeholder="Email" class="connect-form__input">
+            </div>
+            <textarea placeholder="Message" class="connect-form__textarea"></textarea>
+            <button type="submit" class="connect-form__submit">SEND</button>
+          </form>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="connect-section connect-section--faq">
+          <h2 class="connect-section__heading">FAQ</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-item__q">What is Ralle? <span>+</span></button>
+              <div class="faq-item__a">Ralle is a movement-driven community built on connection, resilience, and inclusivity. Through run clubs, calisthenics, and meaningful conversations, we turn movement into a shared experience of belonging.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">Do I need to be athletic to join? <span>+</span></button>
+              <div class="faq-item__a">Not at all. Ralle is not about speed or strength &mdash; it's about showing up, moving together, and building relationships. All fitness levels are welcome.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">Where are your events? <span>+</span></button>
+              <div class="faq-item__a">We currently host events in New York City and Minneapolis, with plans to expand. Check our Events page for the full calendar.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">How do I become a brand partner? <span>+</span></button>
+              <div class="faq-item__a">We love collaborating with brands that share our values. Reach out through the contact form above or email us directly.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: About -->
+    <section class="page page--about" id="page-about">
+      <div class="page__header page__header--navy page__header--video">
+        <video class="page__header-video" autoplay muted loop playsinline>
+          <source src="assets/videos/about-accent.mp4" type="video/mp4">
+        </video>
+        <div class="page__header-overlay"></div>
+        <h1 class="page__title">ABOUT</h1>
+      </div>
+      <div class="about-layout">
+        <!-- Intro -->
+        <div class="about-intro">
+          <div class="about-intro__text">
+            <p class="about-intro__lead">Ralle is a movement-driven community built on connection, resilience, and inclusivity. It's not about speed or strength &mdash; it's about showing up, moving together, and building relationships.</p>
+          </div>
+          <div class="about-intro__story">
+            <h2>Our Story</h2>
+            <p>Ralle was born from a simple yet powerful idea: movement is more than just exercise &mdash; it's a way to connect, grow, and build a community. What started as an informal gathering of friends looking to move together soon evolved into something much greater: a space where people could show up as they are, move freely, and forge real connections.</p>
+            <p>At Ralle, it's not about how fast or skilled you are. It's about the experience of moving with others, breaking down barriers, and embracing the present moment. It's about creating a culture where people feel seen, supported, and encouraged &mdash; not just in fitness, but in life.</p>
+            <p>From its grassroots beginnings in Minneapolis, Ralle has grown through run clubs, calisthenics meetups, and authentic conversations that make movement feel like more than just a workout.</p>
+          </div>
+        </div>
+
+        <!-- Vision & Mission -->
+        <div class="about-vm">
+          <div class="about-vm__img" style="background-image: url('assets/photos/rooftop-group.jpg')"></div>
+          <div class="about-vm__content">
+            <h2>Vision & Mission</h2>
+            <div class="about-vm__block">
+              <h3>Our Vision</h3>
+              <p>To create a global movement where fitness is about connection, not competition &mdash; bringing people together through movement, community, and meaningful conversations.</p>
+            </div>
+            <div class="about-vm__block">
+              <h3>Our Mission</h3>
+              <p>Ralle fosters an inclusive space where everyone can move freely, build relationships, and find support. Through run clubs, calisthenics, and shared experiences, we make movement a vehicle for community and personal growth.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movement Pillars -->
+        <div class="about-pillars">
+          <h2 class="about-pillars__title">3 Movement Pillars</h2>
+          <div class="about-pillar">
+            <div class="about-pillar__img" style="background-image: url('assets/photos/run-track.jpg')"></div>
+            <div class="about-pillar__overlay">
+              <h3>EXERT</h3>
+              <p>Push your limits through running, calisthenics, and strength-based movement. This is where resilience is built.</p>
+            </div>
+          </div>
+          <div class="about-pillar about-pillar--video">
+            <video class="about-pillar__video" autoplay muted loop playsinline>
+              <source src="assets/videos/about-pillar.mp4" type="video/mp4">
+            </video>
+            <div class="about-pillar__overlay">
+              <h3>EXHALE</h3>
+              <p>Slow down with yoga, breathwork, and stretching. Recovery and reflection are essential to the journey.</p>
+            </div>
+          </div>
+          <div class="about-pillar">
+            <div class="about-pillar__img" style="background-image: url('assets/photos/hero-trail-group.jpg')"></div>
+            <div class="about-pillar__overlay">
+              <h3>EXPLORE</h3>
+              <p>Venture beyond the gym. Trail runs, outdoor adventures, and new environments keep movement fresh and inspiring.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brand Values -->
+        <div class="about-values">
+          <h2>Brand Values</h2>
+          <div class="about-values__grid">
+            <div class="about-value">
+              <h4>Community First</h4>
+              <p>Movement is better together. Ralle is built on genuine connections, creating a space where everyone feels welcome and supported.</p>
+            </div>
+            <div class="about-value">
+              <h4>Inclusivity</h4>
+              <p>There are no barriers to movement here. Ralle embraces people of all backgrounds, ages, and abilities.</p>
+            </div>
+            <div class="about-value">
+              <h4>Authenticity</h4>
+              <p>No egos, no pretenses. Ralle is about showing up as you are, embracing real conversations, and fostering a culture of openness.</p>
+            </div>
+            <div class="about-value">
+              <h4>Resilience</h4>
+              <p>Strength isn't just physical &mdash; it's mental and emotional too. Ralle encourages pushing through challenges, both in movement and in life.</p>
+            </div>
+            <div class="about-value">
+              <h4>Joy in Movement</h4>
+              <p>Exercise isn't just about progress &mdash; it's about presence. Ralle celebrates the fun, freedom, and energy that comes from moving together.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: Partners -->
+    <section class="page page--partners" id="page-partners">
+      <div class="page__header page__header--gray page__header--video">
+        <video class="page__header-video" autoplay muted loop playsinline>
+          <source src="assets/videos/partners-accent.mp4" type="video/mp4">
+        </video>
+        <div class="page__header-overlay"></div>
+        <h1 class="page__title">PARTNERS</h1>
+      </div>
+      <div class="partners-layout">
+        <div class="partners-intro">
+          <p class="partners-intro__lead">At Ralle Movements, we believe that movement is a tool for community, bringing us closer to ourselves, to each other, and to the brands who share our values.</p>
+          <p>In each collaboration, we create experiences that make community movement accessible and our partner brands help make that possible.</p>
+        </div>
+
+        <div class="partners-grid">
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/hero-trail-run.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>HOKA</h3>
+              <p>Trail runs and community activations</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/riverside-group.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>Sweetgreen</h3>
+              <p>Post-run fueling and community meals</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/fishing-river.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>Orvis</h3>
+              <p>Outdoor adventures and fly fishing trips</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/kettlebells.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>Athleta</h3>
+              <p>Movement apparel collaborations</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/ralle-sign-group.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>Lululemon</h3>
+              <p>Workshop series and gear</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__img" style="background-image: url('assets/photos/hangout-drinks.jpg')"></div>
+            <div class="partner-card__info">
+              <h3>Athletic Brewing</h3>
+              <p>Post-run refreshments and community hangs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer__inner">
+      <div class="footer__logo">
+        <span class="footer__logo-text">RALLE</span>
+      </div>
+      <div class="footer__tagline">Part Movement. Part Social. Always Both.</div>
+      <div class="footer__bottom">
+        <div class="footer__links">
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Accessibility Statement</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+          <a href="#" aria-label="TikTok">TK</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
